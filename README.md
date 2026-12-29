@@ -30,8 +30,6 @@ Testing the winches with a weight:
 | Power | 12 V supply, buck converter for the electronics |
 | Control | IR remote and receiver |
 
-**What I'd change:** the buck converter's 5 V goes into the Mega's Vin pin, which is meant for 7 to 12 V. It worked, but it should go to the 5V pin.
-
 ## See more
 
 - [Circuit diagram](drawings/circuit_diagram.png)
